@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>TECBLOG</title>
+    <meta charset="utf-8">
+    <style>
+
+    *{
+    margin: 0;
+    padding:0;
+    }
+
+body{
+    font-size: 1em;
+    font-family: "Trebuchet MS", Helvetica, sans-serif;
+    background: #e6e6e6;
+    }
+
+    #area-cabecalho{
+
+        background-color: #f7b600;
+        padding: 15px;
+        text-align: center;
+
+    }
+
+    #area-logo, #area-menu{
+
+        background-color: rgb(255,208,0);
+        padding: 10px;
+    }
+
+    #area-principal{
+
+        width: 920px;
+        margin: 0 auto;
+        padding: 15px;
+    }
+
+    #area-postagens{
+
+        width: 660px;
+        float: left;
+    }
+
+    #area-lateral{
+        background-color: rgb(255,208,0);
+        width: 240px;
+        float: right;
+    }
+
+    .postagem{
+        padding: 20px;
+        margin-bottom: 20px;
+        background: white;
+    }
+
+    .conteudo-lateral{
+         background: rgb(199,199,199);
+         padding: 10px;
+         margin-bottom: 20px;
+
+    }
+
+    .postagem-lateral{
+
+        font-size: 0.8em;
+        padding: 5px;
+        border-bottom: 1px dotted #CCC;
+    }
+
+    #rodape{
+
+        clear: both;
+        text-align:center;
+        padding: 15px;
+        background: #CCC;
+    }
+
+    a{
+        text-decoration: none;
+        
+    }
+
+    a:link, a:visited{
+        color: #f7b600;
+    }
+    
+    a:hover{
+        text-decoration:underline;
+    }
+
+    #area-cabecalho, a:link,  #area-cabecalho, a:visited{
+
+        color:#FFF;
+        padding: 8px 12px;
+    }
+
+    #area-cabecalho, a:hover{
+
+        color:#f7b600;
+        background: #FFF;
+        text-decoration: none;
+    }
+
+    h1{
+        color:#4e4e4e;
+        font-size:2.5em;
+    }
+
+    h2{
+        color: #f7b600;
+    }
+
+    h3{
+
+        color:#565656;
+        background-color: rgb(255,208,0);
+        padding: 5px;
+    }
+
+    p{
+        text-align: justify;
+    }
+
+    .branco{
+        color: white
+    }
+
+    .data-postagem{
+
+        font-size: 0.8em;
+        border-bottom: 1px solid #f4f4f4;
+        padding-bottom: 10px;
+        margin-bottom: 10px;
+        display: block;
+    }
+
+
+    </style>
+
+    
+</head>
+<body>
+
+    <div id="area-cabecalho">
+        <div id="area-logo">
+            <h1>Tec<span class="branco">Blog</span></h1>   
+        </div>
+        <div id="area-menu">
+            <a href="https://sites.google.com/view/tecblogw/início">HOME</a>
+            <a href="https://sites.google.com/view/guijogos/início">JOGOS</a>
+            <a href="https://sites.google.com/view/celularesgui/início">CELULARES</a>
+           <a href="https://sites.google.com/view/informaticagui/início">INFORMÁTICA</a>
+            <a href="">ELETRÔNICOS</a>
+        </div>
+    </div>
+    <div id="area-principal">
+        <div id="area-postagens">
+            <div class="postagem">
+                <h2> Título da postagem 1</h2>
+                <span class="data-postagem">Postado 20 de março de 2022</span>
+                <img width="620px" src="https://picsum.photos/800/300" alt="Imagem de topo aleatória">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam lacus elit, venenatis at dolor vel, congue condimentum tortor. Sed ullamcorper nulla vitae vulputate posuere. Fusce quis arcu sollicitudin, hendrerit lacus ut, laoreet magna. Praesent iaculis arcu at gravida maximus. Integer nec massa nec nisl dignissim pellentesque ac ut quam. Praesent libero risus, hendrerit non viverra eget, condimentum id orci. Sed rutrum facilisis vestibulum. Fusce in pretium nibh. Pellentesque pulvinar orci dui, id vestibulum est accumsan et. Suspendisse potenti. Morbi interdum ullamcorper leo, vitae ullamcorper justo rhoncus non. In et leo ac diam aliquet egestas eleifend in justo. Fusce non mauris nec erat consectetur tincidunt non eget quam. Aliquam feugiat pulvinar purus, vitae porttitor odio ornare non.</p>
+                <a href="">Leia mais</a>
+            </div>
+            <div class="postagem">
+                <h2> Título da postagem 2</h2>
+                <span class="data-postagem">Postado 20 de março de 2022</span>
+                <img width="620px" src="https://picsum.photos/800/300" alt="Imagem de topo aleatória">
+                <p>Fusce condimentum vel lectus sit amet pharetra. Nulla a justo tincidunt velit mollis hendrerit at nec arcu. Quisque egestas, velit sit amet consequat efficitur, dolor quam faucibus eros, ut ullamcorper erat dui ac elit. Donec scelerisque lacus in leo dignissim, a vehicula orci tempus. Etiam tristique ex a lacus convallis commodo. Sed pulvinar quam ac mi suscipit, vitae pretium ante blandit. Nullam efficitur et dui et lacinia.</p>
+                <a href="">Leia mais</a>
+            </div>
+        </div>
+        <div id="area-lateral">
+            <div class="conteudo-lateral">
+                <h3> Postagens recentes</h3>
+                <div class="postagem-lateral">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><br>
+                    <a href="">Leia mais</a>
+                </div>
+                 <div class="postagem-lateral">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><br>
+                    <a href="">Leia mais</a>
+                </div>
+            </div>
+            <div class="conteudo-lateral">
+                <h3> Categorias</h3><br>
+               <a href="https://sites.google.com/view/guijogos/início">JOGOS</a><br><br>
+                <a href="https://sites.google.com/view/celularesgui/início">CELULARES</a><br><br>
+                <a href="https://sites.google.com/view/informaticagui/início">INFORMÁTICA</a><br><br>
+                <a href="">ELETRÔNICOS</a><br><br>
+            </div>
+        </div>
+        <div id="rodape">
+            Todos os direitos reservados
+        </div>
+    </div>
+</body>
+</html>
